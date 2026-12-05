@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>r/indonesia</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23ff4500'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <!-- ===================== TOP NAVBAR ===================== -->
+  <header class="topbar">
+    <div class="topbar__left">
+      <button class="icon-btn" aria-label="Menu">
+        <svg viewBox="0 0 20 20" width="20" height="20"><path fill="currentColor" d="M2 5.5h16v1.6H2zM2 9.2h16v1.6H2zM2 12.9h16v1.6H2z"/></svg>
+      </button>
+      <a class="logo" href="#" aria-label="reddit home">
+        <span class="logo__snoo">
+          <svg viewBox="0 0 40 40" width="26" height="26" aria-hidden="true">
+            <circle cx="20" cy="20" r="20" fill="#ff4500"/>
+            <circle cx="13.5" cy="19" r="3" fill="#fff"/>
+            <circle cx="26.5" cy="19" r="3" fill="#fff"/>
+            <circle cx="14.3" cy="19" r="1.2" fill="#1a1a1b"/>
+            <circle cx="27.3" cy="19" r="1.2" fill="#1a1a1b"/>
+            <path d="M12 25c2 2.4 5 3.6 8 3.6S26 27.4 28 25" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/>
+            <circle cx="31" cy="14" r="3.2" fill="#fff"/>
+            <circle cx="20" cy="8" r="2" fill="#fff"/>
+          </svg>
+        </span>
+        <span class="logo__word">reddit</span>
+      </a>
+    </div>
+
+    <div class="topbar__center">
+      <form class="searchbar" onsubmit="return false;">
+        <span class="searchbar__pill">
+          <svg viewBox="0 0 20 20" width="16" height="16"><circle cx="10" cy="10" r="6" fill="#ff4500"/></svg>
+          r/indonesia
+        </span>
+        <input class="searchbar__input" type="text" placeholder="Search in r/indonesia" aria-label="Search in r/indonesia" />
+        <button type="submit" class="searchbar__btn" aria-label="Search">
+          <svg viewBox="0 0 20 20" width="18" height="18"><path fill="currentColor" d="M8.5 3a5.5 5.5 0 1 0 3.36 9.86l3.64 3.64 1.2-1.2-3.64-3.64A5.5 5.5 0 0 0 8.5 3zm0 1.7a3.8 3.8 0 1 1 0 7.6 3.8 3.8 0 0 1 0-7.6z"/></svg>
+        </button>
+      </form>
+    </div>
+
+    <div class="topbar__right">
+      <button class="icon-btn" aria-label="Translate">
+        <svg viewBox="0 0 20 20" width="20" height="20"><path fill="currentColor" d="M10 2a8 8 0 1 0 0 16 8 8 0 0 0 0-16zm0 1.6c1.2 0 2.6 1.9 3 4.4H7c.4-2.5 1.8-4.4 3-4.4zm-4.6 4.4H3.9a6.4 6.4 0 0 1 3.5-4.1 9.6 9.6 0 0 0-1 4.1zm0 1.6a9.6 9.6 0 0 0 1 4.1 6.4 6.4 0 0 1-3.5-4.1h2.5zm1.6 0h6c-.4 2.5-1.8 4.4-3 4.4s-2.6-1.9-3-4.4zm6 4.1a6.4 6.4 0 0 1 3.5-4.1h-2.5a9.6 9.6 0 0 1-1 4.1zm1-5.7h2.5a6.4 6.4 0 0 0-3.5-4.1 9.6 9.6 0 0 1 1 4.1z"/></svg>
+      </button>
+      <button class="icon-btn" aria-label="Chat">
+        <svg viewBox="0 0 20 20" width="20" height="20"><path fill="currentColor" d="M10 3c-4.4 0-8 2.7-8 6 0 1.9 1.2 3.6 3 4.7-.2.8-.7 2-1.6 2.9 1.6-.1 3-.7 4-1.4.8.2 1.7.3 2.6.3 4.4 0 8-2.7 8-6s-3.6-6.5-8-6.5z"/></svg>
+      </button>
+      <button class="icon-btn" aria-label="Create">
+        <svg viewBox="0 0 20 20" width="20" height="20"><path fill="currentColor" d="M10 3v14M3 10h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <button class="icon-btn" aria-label="Notifications">
+        <svg viewBox="0 0 20 20" width="20" height="20"><path fill="currentColor" d="M10 2a5 5 0 0 0-5 5v3l-1.4 2.1A1 1 0 0 0 4.4 14h11.2a1 1 0 0 0 .8-1.6L15 10V7a5 5 0 0 0-5-5zm-2 13a2 2 0 1 0 4 0z"/></svg>
+      </button>
+      <button class="avatar-btn" aria-label="Account">
+        <span class="avatar avatar--sm">n</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===================== PAGE ===================== -->
+  <main class="page">
+    <!-- Banner -->
+    <div class="banner">
+      <div class="banner__tiles">
+        <span class="tile tile--1">🌋</span>
+        <span class="tile tile--2">🍢</span>
+        <span class="tile tile--3">🇮🇩</span>
+        <span class="tile tile--4">🗿</span>
+        <span class="tile tile--5">🏝️</span>
+        <span class="tile tile--6">🐉</span>
+        <span class="tile tile--7">🍜</span>
+        <span class="tile tile--8">🚌</span>
+        <span class="tile tile--9">🛕</span>
+        <span class="tile tile--10">🌺</span>
+      </div>
+    </div>
+
+    <!-- Community header -->
+    <div class="community-header">
+      <div class="community-header__left">
+        <span class="community-avatar">🇮🇩</span>
+        <h1 class="community-title">r/indonesia</h1>
+      </div>
+      <div class="community-header__right">
+        <button class="btn btn--outline">
+          <svg viewBox="0 0 20 20" width="18" height="18"><path fill="currentColor" d="M10 3v14M3 10h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          Create Post
+        </button>
+        <button class="btn btn--joined" id="joinBtn">Joined</button>
+        <button class="icon-btn icon-btn--round" aria-label="More options">
+          <svg viewBox="0 0 20 20" width="20" height="20"><path fill="currentColor" d="M4 8.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm6 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm6 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z"/></svg>
+        </button>
+      </div>
+    </div>
+    <!-- Two column layout -->
+    <div class="layout">
+      <!-- ============ FEED ============ -->
+      <section class="feed">
+        <div class="highlights">
+          <div class="highlights__title">
+            <svg viewBox="0 0 20 20" width="16" height="16"><path fill="currentColor" d="M3 16l5-5 3 2 6-8-1.2-.9-5 6.6-3-2L2 15z"/></svg>
+            Community highlights
+          </div>
+          <div class="highlights__row">
+            <article class="highlight-card">
+              <h3>05 December 2026 - Weekend Chat Thread</h3>
+              <div class="highlight-card__foot"><span class="mini-badge">💬</span></div>
+            </article>
+            <article class="highlight-card">
+              <h3>Count Your Blessings Thread - November 2026</h3>
+              <div class="highlight-card__foot"><span class="mini-badge">💬</span></div>
+            </article>
+            <article class="highlight-card">
+              <h3>Count Your Blessings Thread - December 2025</h3>
+              <div class="highlight-card__foot"><span class="mini-badge">💬</span></div>
+            </article>
+          </div>
+        </div>
+
+        <!-- ======= THE WHITE BOX: DAILY QUIZ ======= -->
+        <div class="whitebox" id="whitebox">
+          <div class="mascot" id="mascot" aria-hidden="true">
+            <div class="mascot__stage">
+              <svg class="mascot__svg" viewBox="0 0 16 16" shape-rendering="crispEdges">
+                <path class="m-body" d="M4 3H12V4H13V5H14V11H13V12H12V13H4V12H3V11H2V5H3V4H4Z"
+                      fill="#ffb347" stroke="#1a1a1a" stroke-width="1" stroke-linejoin="miter"/>
+                <rect x="4" y="1" width="2" height="2" fill="#ffb347" stroke="#1a1a1a" stroke-width="1"/>
+                <rect x="10" y="1" width="2" height="2" fill="#ffb347" stroke="#1a1a1a" stroke-width="1"/>
+                <rect x="3" y="9" width="2" height="1" fill="#ff8fae"/>
+                <rect x="11" y="9" width="2" height="1" fill="#ff8fae"/>
+                <g class="m-face m-face--idle">
+                  <rect x="5" y="6" width="2" height="2" fill="#1a1a1a"/>
+                  <rect x="9" y="6" width="2" height="2" fill="#1a1a1a"/>
+                  <rect x="5" y="6" width="1" height="1" fill="#ffffff"/>
+                  <rect x="9" y="6" width="1" height="1" fill="#ffffff"/>
+                  <rect x="7" y="10" width="2" height="1" fill="#1a1a1a"/>
+                </g>
+                <g class="m-face m-face--happy">
+                  <rect x="4" y="7" width="1" height="1" fill="#1a1a1a"/>
+                  <rect x="5" y="6" width="1" height="1" fill="#1a1a1a"/>
+                  <rect x="6" y="7" width="1" height="1" fill="#1a1a1a"/>
+                  <rect x="9" y="7" width="1" height="1" fill="#1a1a1a"/>
+                  <rect x="10" y="6" width="1" height="1" fill="#1a1a1a"/>
+                  <rect x="11" y="7" width="1" height="1" fill="#1a1a1a"/>
+                  <rect x="6" y="10" width="1" height="1" fill="#1a1a1a"/>
+                  <rect x="9" y="10" width="1" height="1" fill="#1a1a1a"/>
+                  <rect x="7" y="11" width="2" height="1" fill="#1a1a1a"/>
+                </g>
+                <g class="m-face m-face--sad">
+                  <rect x="5" y="7" width="2" height="1" fill="#1a1a1a"/>
+                  <rect x="9" y="7" width="2" height="1" fill="#1a1a1a"/>
+                  <rect x="6" y="11" width="1" height="1" fill="#1a1a1a"/>
+                  <rect x="9" y="11" width="1" height="1" fill="#1a1a1a"/>
+                  <rect x="7" y="10" width="2" height="1" fill="#1a1a1a"/>
+                </g>
+                <rect class="m-tear" x="11" y="8" width="1" height="2" fill="#4aa3ff"/>
+              </svg>
+            </div>
+          </div>
+          <div class="whitebox__scroll">
+            <div class="quiz" id="quiz">
+              <!-- Quiz content is rendered by quiz.js -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ SIDEBAR ============ -->
+      <aside class="sidebar">
+        <div class="card card--about">
+          <h2 class="card__title">indonesia</h2>
+          <p class="card__desc">
+            Welcome to r/indonesia. Selamat datang di subreddit r/indonesia.
+            Please follow the rules and respect others. Mohon patuhi
+            peraturan subreddit dan hormati orang lain.
+          </p>
+          <ul class="about-list">
+            <li><span class="dot">📅</span> Created Aug 4, 2008</li>
+            <li><span class="dot">🌐</span> Public</li>
+          </ul>
+          <div class="stats">
+            <div><strong>180K</strong><span>Komodo dragons</span></div>
+            <div><strong>25K</strong><span>are on the hunt</span></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="card__eyebrow">USER FLAIR</h3>
+          <div class="flair-user">
+            <span class="avatar avatar--xs">n</span> nivagad
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="card__eyebrow">COMMUNITY ACHIEVEMENTS</h3>
+          <div class="achievements">
+            <span class="ach ach--gold">🏆</span>
+            <span class="ach ach--silver">🥈</span>
+            <span class="ach ach--bronze">🥉</span>
+            <p class="achievements__text">Top 10% Commenter, Repeat Contributor, Flag Planter, +2 more</p>
+          </div>
+          <div class="achievements__foot">
+            <span>5 unlocked</span>
+            <button class="btn btn--pill">View All</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="card__eyebrow">COMMUNITY BOOKMARKS</h3>
+          <ul class="bookmarks">
+            <li><button class="bm">Wiki</button></li>
+            <li><button class="bm">Rules ▾</button></li>
+            <li><button class="bm">r/indonesia Stats</button></li>
+            <li><button class="bm">Recurring Threads ▾</button></li>
+            <li><button class="bm">Thread Filters ▾</button></li>
+            <li><button class="bm">Other Platform ▾</button></li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3 class="card__eyebrow">PINNED THREADS</h3>
+          <ul class="pinned">
+            <li><span class="pin">❤️</span> DATING AND FRIENDS SEEKING</li>
+            <li><span class="pin">😤</span> Monthly Rant/Rage Thread</li>
+            <li><span class="pin">🔥</span> Campfire Corner</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <script src="/quiz-data.js"></script>
+  <script src="/quiz.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
+
+

@@ -1,0 +1,27 @@
+{
+  "name": "reddito-quiz",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static Reddit r/indonesia-style page with a Krillion-style daily quiz, served by Node.js and managed with Bun.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "bun --watch server.js",
+    "serve": "bun server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "reddit",
+    "quiz",
+    "static",
+    "node",
+    "bun"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
