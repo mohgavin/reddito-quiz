@@ -3,6 +3,10 @@
 A static, dark-mode replica of a Reddit **r/indonesia** community page that hosts a
 **Krillion-style Daily Quiz** inside the big white box.
 
+> 🟢 **New to programming?** You don't need to understand any of the rest of this
+> file. Just open **[HOW-TO-RUN.md](HOW-TO-RUN.md)** — it explains everything in
+> plain language, step by step.
+
 - Runtime: **Node.js**
 - Package manager: **Bun**
 - Data: fully static (no database, no network calls)
@@ -82,3 +86,7 @@ Health check: http://localhost:3000/healthz
 - Intentionally **not hyperlinked everywhere** — the page is a visual replica,
   so links are inert buttons/chips.
 - No database is used; the quiz questions are hard-coded for now.
+- The white box **hugs its content** (it is never stretched to fill the
+  viewport), and `quiz.js` auto-scales the quiz down (`transform: scale`)
+  only when space is tight — re-fitting on window resize. So the quiz never
+  scrolls and never grows into a giant empty box.

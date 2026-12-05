@@ -63,6 +63,45 @@
     }, 1500);
   }
 
+  // ---- fit-to-box: scale the quiz so it always fits (never scrolls) --------
+  var fitBox = root.parentElement;
+
+  function fitQuiz() {
+    if (!fitBox) return;
+    root.style.transform = "none"; // measure natural size first
+    var cs = window.getComputedStyle(fitBox);
+    var padY = parseFloat(cs.paddingTop) + parseFloat(cs.paddingBottom);
+    var padX = parseFloat(cs.paddingLeft) + parseFloat(cs.paddingRight);
+    var availH = fitBox.clientHeight - padY;
+    var availW = fitBox.clientWidth - padX;
+    var natH = root.offsetHeight;
+    var natW = root.offsetWidth;
+    if (!natH || !natW || availH <= 0 || availW <= 0) return;
+    // The box hugs its content, so only ever shrink to fit when space is tight.
+    var scale = Math.min(availH / natH, availW / natW, 1);
+    scale = Math.max(0.25, scale);
+    if (scale < 0.999) {
+      root.style.transform = "scale(" + scale.toFixed(4) + ")";
+    }
+  }
+
+  function scheduleFit() {
+    window.requestAnimationFrame(function () {
+      fitQuiz();
+      window.requestAnimationFrame(fitQuiz);
+    });
+  }
+
+  window.addEventListener("resize", scheduleFit);
+  if (window.ResizeObserver && fitBox) {
+    new ResizeObserver(scheduleFit).observe(fitBox);
+  }
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(function () {
+      fitQuiz();
+    });
+  }
+
   var state = {
     index: 0,
     score: 0,
@@ -140,6 +179,7 @@
     });
     actions.appendChild(start);
     root.appendChild(actions);
+    scheduleFit();
   }
 
   // ---- question screen -----------------------------------------------------
@@ -194,6 +234,7 @@
     next.addEventListener("click", nextQuestion);
     actions.appendChild(next);
     root.appendChild(actions);
+    scheduleFit();
   }
 
   function chooseOption(i, btn) {
@@ -315,6 +356,7 @@
     res.appendChild(actions);
 
     root.appendChild(res);
+    scheduleFit();
   }
 
   // ---- boot ----------------------------------------------------------------
